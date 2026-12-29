@@ -1,0 +1,13 @@
+name: Rule idea
+description: Suggest a new rule or a shorter one.
+title: "Idea: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: rule
+    attributes: { label: The rule, in one line }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: A real example it would have fixed }
+    validations: { required: true }
