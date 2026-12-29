@@ -1,0 +1,9 @@
+{
+  "name": "no-slop",
+  "version": "1.0.0",
+  "description": "Short answers, small working code changes, and proof before \"done\".",
+  "author": { "name": "Kumar Manas", "url": "https://github.com/ItzYourHacker" },
+  "repository": "https://github.com/ItzYourHacker/no-slop",
+  "license": "MIT",
+  "keywords": ["ai-slop", "concise", "coding-agents", "agent-skills"]
+}

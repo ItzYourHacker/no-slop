@@ -1,0 +1,12 @@
+{
+  "name": "no-slop",
+  "description": "Short answers, small working code changes, and proof before \"done\".",
+  "owner": { "name": "Kumar Manas", "url": "https://github.com/ItzYourHacker" },
+  "plugins": [
+    {
+      "name": "no-slop",
+      "source": "./",
+      "description": "Short answers, small working code changes, and proof before \"done\"."
+    }
+  ]
+}
