@@ -7,11 +7,11 @@ const root = path.join(import.meta.dirname, '..')
 const read = (file) => fs.readFileSync(path.join(root, file), 'utf8').replaceAll('\r\n', '\n')
 const problems = []
 
-const header = /^---\nname: (.+)\ndescription: >\n([\s\S]+?)\n---\n/.exec(read('skills/no-slop/SKILL.md'))
+const header = /^---\nname: (.+)\ndescription: >\n([\s\S]+?)\n---\n/.exec(read('plugin/skills/no-slop/SKILL.md'))
 if (header?.[1] !== 'no-slop') problems.push('SKILL.md: name must be "no-slop", followed by a description')
 else if (header[2].replace(/\s+/g, ' ').trim().length > 1024) problems.push('SKILL.md: description is over 1024 characters')
 
-for (const file of ['.claude-plugin/plugin.json', '.claude-plugin/marketplace.json']) {
+for (const file of ['plugin/.claude-plugin/plugin.json', '.claude-plugin/marketplace.json']) {
   try { JSON.parse(read(file)) } catch (error) { problems.push(`${file}: ${error.message}`) }
 }
 

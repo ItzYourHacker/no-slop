@@ -12,7 +12,7 @@ const antislop = ['antislop', 'antislop-ui', 'antislop-copywriting', 'antislop-h
 
 const arms = {
   none: { dirs: [], prefix: '' },
-  'no-slop': { dirs: [path.join(here, '../skills/no-slop')], prefix: '/no-slop ' },
+  'no-slop': { dirs: [path.join(here, '../plugin/skills/no-slop')], prefix: '/no-slop ' },
   caveman: { dirs: [path.join(repos, 'caveman/skills/caveman')], prefix: '/caveman ' },
   karpathy: { dirs: [path.join(repos, 'andrej-karpathy-skills/skills/karpathy-guidelines')], prefix: '/karpathy-guidelines ' },
   // anti-slop asks "during or after?" and waits, so the prompt answers it.

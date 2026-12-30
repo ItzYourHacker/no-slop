@@ -8,7 +8,7 @@ Include what happens, how to reproduce it, and which agent you used.
 
 ## What is in this repo
 
-- `skills/no-slop/SKILL.md` is plain text. It has no scripts, hooks, network calls or dependencies. Installing the skill copies only this folder.
+- `plugin/skills/no-slop/SKILL.md` is plain text. It has no scripts, hooks, network calls or dependencies. Installing the skill copies only this folder.
 - The Claude Code plugin adds the same file and nothing that runs.
 - `bench/run.mjs` and `scripts/check.mjs` are for contributors. The benchmark starts Claude Code in temporary folders and lets it edit files and run Node there. Read it before running it.
 

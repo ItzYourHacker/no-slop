@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "no-slop",
-      "source": "./",
+      "source": "./plugin",
       "description": "Short answers, small working code changes, and proof before \"done\"."
     }
   ]

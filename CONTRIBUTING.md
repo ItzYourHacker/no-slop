@@ -8,7 +8,7 @@ Open an [issue](https://github.com/ItzYourHacker/no-slop/issues/new/choose) with
 
 ## Change the skill
 
-Edit `skills/no-slop/SKILL.md`. A new rule should:
+Edit `plugin/skills/no-slop/SKILL.md`. A new rule should:
 
 1. Fix something an agent really did wrong. Show the request and the reply.
 2. Say what to do in one line, in plain words.
